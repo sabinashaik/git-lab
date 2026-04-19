@@ -1,1 +1,1 @@
-function getUserStatus(user) { return user.isActive === true; }
+function getUserStatus(user) { return user.status=="Active"; }
